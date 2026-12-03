@@ -934,6 +934,7 @@ ide_tree_list_item_bind_cb (IdeTree                  *self,
   IdeTreeExpander *expander;
   GtkTreeListRow *row;
   GtkWidget *suffix;
+  gboolean placeholder;
 
   g_assert (IDE_IS_TREE (self));
   g_assert (GTK_IS_LIST_ITEM (item));
@@ -949,6 +950,11 @@ ide_tree_list_item_bind_cb (IdeTree                  *self,
   g_assert (GTK_IS_TREE_LIST_ROW (row));
   g_assert (IDE_IS_TREE_EXPANDER (expander));
   g_assert (IDE_IS_TREE_NODE (node));
+
+  placeholder = ide_tree_empty_is_placeholder (node);
+  gtk_list_item_set_selectable (item, !placeholder);
+  gtk_list_item_set_activatable (item, !placeholder);
+  gtk_widget_set_sensitive (GTK_WIDGET (expander), !placeholder);
 
   ide_tree_expander_set_list_row (expander, row);
 
@@ -1016,7 +1022,7 @@ ide_tree_list_item_unbind_cb (IdeTree                  *self,
 
 #define UNBIND_PROPERTY(name, to) \
   G_STMT_START { \
-    GBinding *binding = g_object_steal_data (G_OBJECT (expander), "BINDING_" name); \
+    GBinding *binding = g_object_steal_data (G_OBJECT (expander), "BINDING_" name to); \
     if (binding != NULL) \
       { \
         g_binding_unbind (binding); \

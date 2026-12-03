@@ -28,6 +28,7 @@ G_BEGIN_DECLS
 
 G_DECLARE_FINAL_TYPE (IdeTreeEmpty, ide_tree_empty, IDE, TREE_EMPTY, GObject)
 
-GListModel *ide_tree_empty_new (IdeTreeNode *node);
+GListModel *ide_tree_empty_new            (IdeTreeNode *node);
+gboolean    ide_tree_empty_is_placeholder (IdeTreeNode *node);
 
 G_END_DECLS

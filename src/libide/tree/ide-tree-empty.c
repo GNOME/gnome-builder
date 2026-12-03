@@ -244,7 +244,16 @@ ide_tree_empty_init (IdeTreeEmpty *self)
 {
   self->empty = TRUE;
   self->child = ide_tree_node_new ();
+  g_object_set_data (G_OBJECT (self->child), "IDE_TREE_EMPTY_PLACEHOLDER", GINT_TO_POINTER (1));
   ide_tree_node_set_use_markup (self->child, TRUE);
+}
+
+gboolean
+ide_tree_empty_is_placeholder (IdeTreeNode *node)
+{
+  g_return_val_if_fail (IDE_IS_TREE_NODE (node), FALSE);
+
+  return g_object_get_data (G_OBJECT (node), "IDE_TREE_EMPTY_PLACEHOLDER") != NULL;
 }
 
 static gboolean
