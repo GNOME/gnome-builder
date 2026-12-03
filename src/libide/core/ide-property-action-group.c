@@ -364,9 +364,6 @@ ide_property_action_group_get_action_state_hint (GActionGroup *group,
                                                  const char   *action_name)
 {
   IdePropertyActionGroup *self = IDE_PROPERTY_ACTION_GROUP (group);
-  g_autoptr(GObject) item = g_weak_ref_get (&self->item_wr);
-
-  g_return_val_if_fail (item != NULL, NULL);
 
   for (guint i = 0; i < self->mappings->len; i++)
     {
