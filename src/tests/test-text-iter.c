@@ -18,12 +18,35 @@
 
 #include <libide-sourceview.h>
 
+#ifdef GTK_SOURCE_AVAILABLE_IN_5_24
+static void
+language_prepared_cb (GObject      *object,
+                      GAsyncResult *result,
+                      gpointer      user_data)
+{
+  g_autoptr(GError) error = NULL;
+  gboolean *ready = user_data;
+
+  G_GNUC_BEGIN_IGNORE_DEPRECATIONS
+  g_assert_true (gtk_source_language_prepare_finish (GTK_SOURCE_LANGUAGE (object), result, &error));
+  G_GNUC_END_IGNORE_DEPRECATIONS
+  g_assert_no_error (error);
+
+  *ready = TRUE;
+}
+#endif
+
 static void
 test_current_symbol (void)
 {
   g_autoptr(GtkTextBuffer) buffer = GTK_TEXT_BUFFER (gtk_source_buffer_new (NULL));
   GtkSourceLanguageManager *m = gtk_source_language_manager_get_default ();
   GtkSourceLanguage *l = gtk_source_language_manager_get_language (m, "c");
+  GtkTextIter start;
+  GtkTextIter end;
+#ifdef GTK_SOURCE_AVAILABLE_IN_5_24
+  gboolean ready = FALSE;
+#endif
   static const gchar *expected[] = {
     NULL, NULL, NULL, NULL, NULL,
     "c", "co", "con", "cons", "const",
@@ -36,13 +59,22 @@ test_current_symbol (void)
     NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL,
   };
 
+  g_assert_nonnull (l);
+
   gtk_source_buffer_set_language (GTK_SOURCE_BUFFER (buffer), l);
   gtk_source_buffer_set_highlight_syntax (GTK_SOURCE_BUFFER (buffer), TRUE);
   gtk_text_buffer_set_text (buffer, "  { const gchar *str = g_strdup (\"something\"); }", -1);
 
-  /* Update syntax data immediately for gsv context classes */
-  while (g_main_context_pending (NULL))
-    g_main_context_iteration (NULL, FALSE);
+#ifdef GTK_SOURCE_AVAILABLE_IN_5_24
+  G_GNUC_BEGIN_IGNORE_DEPRECATIONS
+  gtk_source_language_prepare_async (l, NULL, language_prepared_cb, &ready);
+  G_GNUC_END_IGNORE_DEPRECATIONS
+  while (!ready)
+    g_main_context_iteration (NULL, TRUE);
+#endif
+
+  gtk_text_buffer_get_bounds (buffer, &start, &end);
+  gtk_source_buffer_ensure_highlight (GTK_SOURCE_BUFFER (buffer), &start, &end);
 
   for (guint i = 0; i < G_N_ELEMENTS (expected); i++)
     {
