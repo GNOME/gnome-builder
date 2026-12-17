@@ -152,7 +152,7 @@ msgstr "ИСР"
 
 #: data/appdata/org.gnome.Builder.metainfo.xml.in.in:52
 msgid "integrated development environment"
-msgstr "интергрирана среда за разработка"
+msgstr "интегрирана среда за разработка"
 
 #: data/appdata/org.gnome.Builder.metainfo.xml.in.in:53
 msgid "code editor"
@@ -498,7 +498,7 @@ msgstr "Дали обзорът на кода да се показва."
 #: data/gsettings/org.gnome.builder.editor.gschema.xml:101
 #: src/plugins/editorui/tweaks.ui:283
 msgid "Draw Spaces"
-msgstr "Oткрояване на интервали"
+msgstr "Открояване на интервали"
 
 #: data/gsettings/org.gnome.builder.editor.gschema.xml:102
 msgid "The various types of space to draw in the editor."
@@ -667,7 +667,7 @@ msgstr "Стилът на интерфейса за промяна на стра
 
 #: data/gsettings/org.gnome.builder.gschema.xml:64
 msgid "Default License"
-msgstr "Стандартeн лиценз"
+msgstr "Стандартен лиценз"
 
 #: data/gsettings/org.gnome.builder.gschema.xml:65
 msgid "The default license to use for new projects"
@@ -1823,7 +1823,7 @@ msgstr "Проектът е зареден"
 #: src/libide/gui/ide-workbench.c:1296
 #, c-format
 msgid "Loading project “%s”"
-msgstr "Зареждане на проекта “%s”"
+msgstr "Зареждане на проекта „%s“"
 
 #: src/libide/gui/ide-workbench.c:1615
 msgid "Open"
@@ -3025,7 +3025,7 @@ msgstr "Използване на висок контраст при старт�
 
 #: src/plugins/buildui/gtk/menus.ui:265
 msgid "Adaptive Preview"
-msgstr "Предварителния преглед…"
+msgstr "Адаптивен предварителен преглед…"
 
 #: src/plugins/buildui/gtk/menus.ui:268
 msgid "Start the app in adaptive preview"
@@ -4398,7 +4398,7 @@ msgstr ""
 
 #: src/plugins/editorui/tweaks-language.ui:111
 msgid "Auto Indent"
-msgstr "Автоматичeн отстъп"
+msgstr "Автоматичен отстъп"
 
 #: src/plugins/editorui/tweaks-language.ui:112
 msgid "Automatically indent source code as you type"
@@ -4452,7 +4452,7 @@ msgstr "Презаписване на затварящи кръгли, квад�
 
 #: src/plugins/editorui/tweaks-language.ui:223
 msgid "Insert Matching Brace"
-msgstr "Вмъкване на съответстващa фигурна скоба"
+msgstr "Вмъкване на съответстваща фигурна скоба"
 
 #: src/plugins/editorui/tweaks-language.ui:224
 msgid "Insert matching character for braces, brackets, parenthesis, and quotes"
@@ -4856,7 +4856,7 @@ msgstr "Клиентът е затворен"
 #: src/plugins/flatpak/gbp-flatpak-config-provider.c:806
 #, c-format
 msgid "Failed to remove flatpak manifest: %s"
-msgstr "Манифестът на Flatpak не може да се премахнe: %s"
+msgstr "Манифестът на Flatpak не може да се премахне: %s"
 
 #: src/plugins/flatpak/gbp-flatpak-download-stage.c:73
 msgid "Network is not available, skipping downloads"
@@ -6303,7 +6303,7 @@ msgstr "Няма клавишни комбинации"
 
 #: src/plugins/shortcutui/gbp-shortcutui-dialog.ui:53
 msgid "Try a different search"
-msgstr "Oпитайте различно търсене"
+msgstr "Опитайте различно търсене"
 
 #: src/plugins/shortcutui/gbp-shortcutui-dialog.ui:73
 msgid "_Reset All"
