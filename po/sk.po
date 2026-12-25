@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-builder master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-builder/issues\n"
-"POT-Creation-Date: 2026-03-17 17:20+0000\n"
+"POT-Creation-Date: 2026-12-03 23:13+0000\n"
 "PO-Revision-Date: 2026-04-30 11:36+0200\n"
 "Last-Translator: Peter Mráz <etkinator@gmail.com>\n"
 "Language-Team: slovenčina <>\n"
@@ -22,8 +22,8 @@ msgstr ""
 #: data/org.gnome.Builder.desktop.in.in:2
 #: src/libide/editor/ide-editor-workspace.ui:50
 #: src/libide/editor/ide-editor-workspace.ui:92
-#: src/libide/gui/ide-application-actions.c:163 src/main.c:218
-#: src/plugins/newcomers/gbp-newcomers-section.ui:39
+#: src/libide/gui/ide-application-actions.c:163 src/main.c:222
+#: src/plugins/newcomers/gbp-newcomers-section.ui:30
 #: src/plugins/shortcutui/tweaks.ui:25
 msgid "Builder"
 msgstr "Stavbár"
@@ -34,6 +34,7 @@ msgstr "Vytvárajte aplikácie pre GNOME"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/appdata/org.gnome.Builder.metainfo.xml.in.in:10
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:12
 msgid "Christian Hergert"
 msgstr "Christian Hergert"
 
@@ -137,10 +138,117 @@ msgid "Fast fuzzy text search across files and symbols"
 msgstr "Rýchle hľadanie približného textu naprieč súbormi a symbolmi"
 
 #: data/appdata/org.gnome.Builder.metainfo.xml.in.in:45
-#, fuzzy
-#| msgid "Integration with Git"
+
 msgid "Arduino integration with arduino-cli"
-msgstr "Prepojenie s Gitom"
+msgstr "Integrácia Arduina pomocou arduino-cli"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:51
+
+msgid "IDE"
+msgstr "IDE"
+
+# konfiguračná fáza pipeline
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:52
+
+msgid "integrated development environment"
+msgstr "Integrované vývojové prostredie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:53
+
+msgid "code editor"
+msgstr "Editor zdrojového kódu"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:54
+
+msgid "coding"
+msgstr "Písanie kódu"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:55
+
+msgid "programming"
+msgstr "Programovanie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:56
+msgid "software developers"
+msgstr "Vývojári softvéru"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:57
+msgid "software development"
+msgstr "Vývoj softvéru"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:58
+
+msgid "compiling"
+msgstr "Kompilácia"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:59
+
+msgid "building"
+msgstr "Zostavovanie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:60
+
+msgid "runtimes"
+msgstr "Prostredia na spustenie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:61
+#: src/libide/plugins/ide-plugin.c:337 src/plugins/sdkui/tweaks.ui:9
+msgid "SDKs"
+msgstr "Vývojové sady"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:62
+
+msgid "GTK inspector"
+msgstr "Inšpektor GTK"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:63
+
+msgid "D-Bus inspector"
+msgstr "Inšpektor D-Bus"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:64
+
+msgid "debugger"
+msgstr "Ladiaci nástroj"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:65
+
+msgid "debugging"
+msgstr "Ladenie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:67
+
+msgid "memory leaks detector"
+msgstr "Detektor únikov pamäte"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:69
+
+msgid "unit tests"
+msgstr "Jednotkové testy"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:70
+msgid "automated testing"
+msgstr "Automatizované testovanie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:71
+
+msgid "documentation"
+msgstr "Dokumentácia"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:72
+
+msgid "autocompletion"
+msgstr "Automatické dopĺňanie"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:73
+
+msgid "profiler"
+msgstr "Profilovací nástroj"
+
+#: data/appdata/org.gnome.Builder.metainfo.xml.in.in:74
+
+msgid "profiling"
+msgstr "Profilovanie"
 
 #: data/appdata/org.gnome.Builder.metainfo.xml.in.in:110
 msgid "Debug with the GNU debugger"
@@ -386,11 +494,11 @@ msgstr ""
 
 #: data/gsettings/org.gnome.builder.editor.gschema.xml:96
 msgid "Overview Map Policy"
-msgstr "Politika náhľadovej mapy"
+msgstr "Pravidlá zobrazenia prehľadovej mapy"
 
 #: data/gsettings/org.gnome.builder.editor.gschema.xml:97
 msgid "When the overview map should be displayed."
-msgstr "Či sa má zobraziť mapa s náhľadom."
+msgstr "Kedy sa má zobrazovať prehľadová mapa."
 
 #: data/gsettings/org.gnome.builder.editor.gschema.xml:101
 #: src/plugins/editorui/tweaks.ui:283
@@ -523,8 +631,7 @@ msgstr "Variant štýlu"
 msgid ""
 "Use the light or dark variant of the GTK theme and/or GtkSourceView style "
 "scheme."
-msgstr ""
-"Použije svetlý alebo tmavý variant témy GTK a/alebo štýlu témy GtkSourceView."
+msgstr "Použiť svetlý alebo tmavý variant témy GTK a/alebo schémy štýlov GtkSourceView."
 
 #. Translators: This is the default directory name for user’s
 #. projects. Do NOT change the ASCII double quotes ("") to your
@@ -687,8 +794,7 @@ msgstr "Podrobné zaznamenávanie"
 #: data/gsettings/org.gnome.builder.project.gschema.xml:51
 msgid ""
 "If G_MESSAGES_DEBUG=all should be used when running the target application"
-msgstr ""
-"Či má byť použité G_MESSAGES_DEBUG=all pri spustení cieľovej aplikácie"
+msgstr "Či má byť použité G_MESSAGES_DEBUG=all pri spustení cieľovej aplikácie"
 
 #: data/gsettings/org.gnome.builder.project.gschema.xml:56
 msgid "Cache Root"
@@ -736,7 +842,7 @@ msgstr "Klonovať repozitár"
 
 #: data/org.gnome.Builder.desktop.in.in:31
 msgid "New Editor Workspace"
-msgstr "Nový priestor v editore"
+msgstr "Nový pracovný priestor editora"
 
 #. translators: %u is replaced with an incrementing number
 #: src/libide/code/ide-buffer-manager.c:397
@@ -776,7 +882,7 @@ msgstr "Zlyhalo uloženie konceptu: %s"
 msgid "Untitled"
 msgstr "Bez názvu"
 
-#: src/libide/core/ide-global.c:499 src/libide/greeter/gtk/menus.ui:11
+#: src/libide/core/ide-global.c:500 src/libide/greeter/gtk/menus.ui:11
 #: src/libide/gui/gtk/menus.ui:11 src/plugins/create-project/gtk/menus.ui:6
 #: src/plugins/projectui/tweaks.ui:9
 msgid "Projects"
@@ -1806,10 +1912,6 @@ msgstr "Webové sídlo"
 msgid "Version Control"
 msgstr "Správa verzií"
 
-#: src/libide/plugins/ide-plugin.c:337 src/plugins/sdkui/tweaks.ui:9
-msgid "SDKs"
-msgstr "Vývojové sady"
-
 #: src/libide/plugins/ide-plugin.c:338 src/plugins/buildui/tweaks.ui:244
 msgid "Language Servers"
 msgstr "Jazykové servery"
@@ -2193,11 +2295,11 @@ msgstr "Vynulovať a vyčistiť"
 msgid "Process terminated by signal %d"
 msgstr "Proces bol ukončený signálom %d"
 
-#: src/libide/tree/ide-tree-empty.c:257
+#: src/libide/tree/ide-tree-empty.c:266
 msgid "<i>Loading</i>"
 msgstr "<i>Načítavanie</i>"
 
-#: src/libide/tree/ide-tree-empty.c:259
+#: src/libide/tree/ide-tree-empty.c:268
 msgid "Empty"
 msgstr "Prázdny"
 
@@ -2240,7 +2342,7 @@ msgstr "Nič"
 msgid "Blank page"
 msgstr "Prázdna stránka"
 
-#: src/main.c:128
+#: src/main.c:130
 msgid "Run a new instance of Builder"
 msgstr "Spustí novú inštanciu programu Stavbár"
 
@@ -2636,8 +2738,7 @@ msgstr "Urobiť aktívnou"
 
 #: src/plugins/buildui/gbp-buildui-tweaks-addin.c:219
 msgid "Make configuration active and reload build pipeline"
-msgstr ""
-"Urobí konfiguráciu aktívnou a opätovne načítala zreťazený postup zostavovania"
+msgstr "Aktivovať konfiguráciu a znova načítať zreťazený postup zostavovania"
 
 #: src/plugins/buildui/gbp-buildui-tweaks-addin.c:232
 msgid "Delete"
@@ -2939,14 +3040,13 @@ msgid "Use high contrast theme when running the project"
 msgstr "Pri spustení projektu použije tému s vysokým kontrastom"
 
 #: src/plugins/buildui/gtk/menus.ui:265
-#, fuzzy
-#| msgid "Open Preview…"
+
 msgid "Adaptive Preview"
-msgstr "Otvoriť náhľad…"
+msgstr "Adaptívny náhľad"
 
 #: src/plugins/buildui/gtk/menus.ui:268
 msgid "Start the app in adaptive preview"
-msgstr ""
+msgstr "Spustiť aplikáciu v adaptívnom náhľade"
 
 #: src/plugins/buildui/gtk/menus.ui:271
 msgid "Text Direction"
@@ -3019,58 +3119,51 @@ msgid "Use the Cairo software renderer when running the project"
 msgstr "Pri spustení projektu použije softvérový vykresľovač Cairo"
 
 #: src/plugins/buildui/gtk/menus.ui:330
-#, fuzzy
-#| msgid "Save & Restore"
+
 msgid "Save/Restore"
 msgstr "Uloženie a obnovenie"
 
 #: src/plugins/buildui/gtk/menus.ui:336
-#, fuzzy
-#| msgid "Use the default GTK renderer when running the project"
+
 msgid "Use default restore reason when running the project"
-msgstr "Pri spustení projektu použije predvolený vykresľovač GTK"
+msgstr "Pri spustení projektu použiť predvolený dôvod obnovenia"
 
 #: src/plugins/buildui/gtk/menus.ui:339
 msgid "Pristine"
-msgstr ""
+msgstr "Čistý stav"
 
 #: src/plugins/buildui/gtk/menus.ui:343
-#, fuzzy
-#| msgid "Use the GL renderer when running the project"
+
 msgid "Use pristine as restore reason when running the project"
-msgstr "Pri spustení projektu použije vykresľovač GL"
+msgstr "Pri spustení projektu použiť čistý stav ako dôvod obnovenia"
 
 #: src/plugins/buildui/gtk/menus.ui:346
 msgid "Normal Launch"
-msgstr ""
+msgstr "Bežné spustenie"
 
 #: src/plugins/buildui/gtk/menus.ui:350
-#, fuzzy
-#| msgid "Use orange accent color when running the project"
+
 msgid "Use normal launch as restore reason when running the project"
-msgstr "Pri spustení projektu použije oranžovú farbu zvýraznenia"
+msgstr "Pri spustení projektu použiť bežné spustenie ako dôvod obnovenia"
 
 #: src/plugins/buildui/gtk/menus.ui:353
 msgid "Recover"
-msgstr ""
+msgstr "Zotavenie"
 
 #: src/plugins/buildui/gtk/menus.ui:357
-#, fuzzy
-#| msgid "Use the GL renderer when running the project"
+
 msgid "Use recover as restore reason when running the project"
-msgstr "Pri spustení projektu použije vykresľovač GL"
+msgstr "Pri spustení projektu použiť zotavenie ako dôvod obnovenia"
 
 #: src/plugins/buildui/gtk/menus.ui:360
-#, fuzzy
-#| msgid "Save & Restore"
+
 msgid "Restore"
-msgstr "Uloženie a obnovenie"
+msgstr "Obnovenie"
 
 #: src/plugins/buildui/gtk/menus.ui:364
-#, fuzzy
-#| msgid "Use the Cairo software renderer when running the project"
+
 msgid "Use full session restore as restore reason when running the project"
-msgstr "Pri spustení projektu použije softvérový vykresľovač Cairo"
+msgstr "Pri spustení projektu použiť úplné obnovenie relácie ako dôvod obnovenia"
 
 #: src/plugins/buildui/gtk/menus.ui:372
 msgid "Request verbose logging when running the project"
@@ -3124,7 +3217,7 @@ msgstr "Nikdy"
 
 #: src/plugins/buildui/gtk/preferences.ui:93
 msgid "Overview map is never displayed"
-msgstr "Mapa s náhľadom sa nikdy nezobrazí"
+msgstr "Prehľadová mapa sa nikdy nezobrazuje"
 
 #: src/plugins/buildui/gtk/preferences.ui:98
 msgid "Always"
@@ -3132,7 +3225,7 @@ msgstr "Vždy"
 
 #: src/plugins/buildui/gtk/preferences.ui:99
 msgid "Overview map is always displayed"
-msgstr "Mapa s náhľadom sa zobrazí vždy"
+msgstr "Prehľadová mapa sa zobrazuje vždy"
 
 #: src/plugins/buildui/gtk/preferences.ui:104
 msgid "Auto"
@@ -3140,7 +3233,7 @@ msgstr "Automaticky"
 
 #: src/plugins/buildui/gtk/preferences.ui:105
 msgid "Overview map is automatically displayed based on user input"
-msgstr "Mapa s náhľadom sa zobrazí automaticky podľa vstupu používateľa"
+msgstr "Prehľadová mapa sa zobrazuje automaticky podľa vstupu používateľa"
 
 #: src/plugins/buildui/gtk/preferences.ui:112
 msgid "Navigate with Tabs"
@@ -3776,24 +3869,22 @@ msgstr "Vytvorí nový projekt zo šablóny"
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:276
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:307
 msgid "Angle"
-msgstr ""
+msgstr "Uhol"
 
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:280
-#, fuzzy
-#| msgid "Text Direction"
+
 msgid "Direction"
-msgstr "Smer textu"
+msgstr "Smer"
 
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:288
 msgid "Shape"
-msgstr ""
+msgstr "Tvar"
 
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:292
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:311
-#, fuzzy
-#| msgid "Consumption"
+
 msgid "Position"
-msgstr "Spotreba"
+msgstr "Poloha"
 
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:300
 #: src/plugins/ls/gbp-ls-page.ui:49
@@ -3804,7 +3895,7 @@ msgstr "Veľkosť"
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:331
 #: src/plugins/css-preview/gbp-css-preview-hover-provider.c:335
 msgid "Stops"
-msgstr ""
+msgstr "Body prechodu"
 
 #: src/plugins/ctags/ide-ctags-service.c:132
 msgid ""
@@ -4151,11 +4242,11 @@ msgstr "Medzery"
 msgid "Tabs"
 msgstr "Tabulátory"
 
-#: src/plugins/editorui/gbp-editorui-workspace-addin.c:540
+#: src/plugins/editorui/gbp-editorui-workspace-addin.c:541
 msgid "Go"
 msgstr "Prejsť"
 
-#: src/plugins/editorui/gbp-editorui-workspace-addin.c:541
+#: src/plugins/editorui/gbp-editorui-workspace-addin.c:542
 #: src/plugins/menu-search/gtk/menus.ui:87
 msgid "Go to Line"
 msgstr "Prejsť na riadok"
@@ -4215,7 +4306,7 @@ msgstr "Mac (CR)"
 
 #: src/plugins/editorui/gtk/menus.ui:104 src/plugins/editorui/gtk/menus.ui:113
 msgid "New Editor Workspace…"
-msgstr "Nový priestor editora…"
+msgstr "Nový pracovný priestor editora…"
 
 #: src/plugins/editorui/gtk/menus.ui:124
 msgid "New _File"
@@ -4231,7 +4322,7 @@ msgstr "Otvoriť v novom ráme"
 
 #: src/plugins/editorui/gtk/menus.ui:147
 msgid "Open in New Workspace…"
-msgstr "Otvoriť v novom priestore…"
+msgstr "Otvoriť v novom pracovnom priestore…"
 
 #: src/plugins/editorui/gtk/menus.ui:163 src/plugins/terminal/gtk/menus.ui:50
 msgid "Save _As"
@@ -4929,7 +5020,7 @@ msgstr "Krížový prekladač GCC %s (Systém)"
 #: src/plugins/git/daemon/ipc-git-blame-impl.c:351
 #, c-format
 msgid "Original error: %s"
-msgstr ""
+msgstr "Pôvodná chyba: %s"
 
 #: src/plugins/git/daemon/ipc-git-change-monitor-impl.c:119
 #, c-format
@@ -4967,70 +5058,66 @@ msgstr "Nie je možné podpísať začlenenie bez GPG_KEY_ID"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:101
 msgid "in the future"
-msgstr ""
+msgstr "v budúcnosti"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:112
-#, fuzzy
-#| msgid "Just now"
+
 msgid "just now"
-msgstr "Práve teraz"
+msgstr "práve teraz"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:114
 #, c-format
 msgid "%ld minute ago"
 msgid_plural "%ld minutes ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Pred %ld minútami"
+msgstr[1] "Pred %ld minútou"
+msgstr[2] "Pred %ld minútami"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:119
-#, fuzzy, c-format
-#| msgid "An hour ago"
+#, c-format
 msgid "%ld hour ago"
 msgid_plural "%ld hours ago"
-msgstr[0] "Pred hodinou"
-msgstr[1] "Pred hodinou"
-msgstr[2] "Pred hodinou"
+msgstr[0] "Pred %ld hodinami"
+msgstr[1] "Pred %ld hodinou"
+msgstr[2] "Pred %ld hodinami"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:124
 #, c-format
 msgid "%ld day ago"
 msgid_plural "%ld days ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Pred %ld dňami"
+msgstr[1] "Pred %ld dňom"
+msgstr[2] "Pred %ld dňami"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:129
 #, c-format
 msgid "%ld week ago"
 msgid_plural "%ld weeks ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Pred %ld týždňami"
+msgstr[1] "Pred %ld týždňom"
+msgstr[2] "Pred %ld týždňami"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:134
 #, c-format
 msgid "%ld month ago"
 msgid_plural "%ld months ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Pred %ld mesiacmi"
+msgstr[1] "Pred %ld mesiacom"
+msgstr[2] "Pred %ld mesiacmi"
 
 # DK: https://bugzilla.gnome.org/show_bug.cgi?id=753665
 #: src/plugins/git/gbp-git-annotation-provider.c:139
-#, fuzzy, c-format
-#| msgid "About %u year ago"
-#| msgid_plural "About %u years ago"
+#, c-format
 msgid "%ld year ago"
 msgid_plural "%ld years ago"
-msgstr[0] "Pred %u rokmi"
-msgstr[1] "Pred %u rokom"
-msgstr[2] "Pred %u rokmi"
+msgstr[0] "Pred %ld rokmi"
+msgstr[1] "Pred %ld rokom"
+msgstr[2] "Pred %ld rokmi"
 
 #: src/plugins/git/gbp-git-annotation-provider.c:228
 #, c-format
 msgid "%s, %s"
-msgstr ""
+msgstr "%s, %s"
 
 #: src/plugins/git/gbp-git-buffer-change-monitor.c:407
 #, c-format
@@ -5099,13 +5186,12 @@ msgstr "Git"
 
 #: src/plugins/git/settings-tweaks.ui:12 src/plugins/git/tweaks.ui:40
 msgid "Git Blame"
-msgstr ""
+msgstr "Git Blame"
 
 #: src/plugins/git/settings-tweaks.ui:15 src/plugins/git/tweaks.ui:43
-#, fuzzy
-#| msgid "Show line numbers"
+
 msgid "Show Inline Git Blame"
-msgstr "Zobraziť čísla riadkov"
+msgstr "Zobraziť údaje o autorstve riadkov priamo v editore"
 
 #: src/plugins/git/tweaks.ui:13
 msgid "Authorship"
@@ -5418,60 +5504,52 @@ msgid "Reveal in Project Tree"
 msgstr "Odhalenie v strome projektu"
 
 #: src/plugins/menu-search/gtk/menus.ui:109
-#, fuzzy
-#| msgid "File must be within the project tree."
+
 msgid "Reveal the current page in the project tree"
-msgstr "Súbor sa musí nachádzať v strome projektu."
+msgstr "Zobraziť aktuálnu stránku v strome projektu"
 
 #: src/plugins/menu-search/gtk/menus.ui:115
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Save the current page"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Uložiť aktuálnu stránku"
 
 #: src/plugins/menu-search/gtk/menus.ui:121
 msgid "Move Page Down"
-msgstr ""
+msgstr "Presunúť stránku nadol"
 
 #: src/plugins/menu-search/gtk/menus.ui:122
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Move the current page down"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Presunúť aktuálnu stránku nadol"
 
 #: src/plugins/menu-search/gtk/menus.ui:127
-#, fuzzy
-#| msgid "Move Left"
+
 msgid "Move Page Left"
-msgstr "Presunúť doľava"
+msgstr "Presunúť stránku doľava"
 
 #: src/plugins/menu-search/gtk/menus.ui:128
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Move the current page left"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Presunúť aktuálnu stránku doľava"
 
 #: src/plugins/menu-search/gtk/menus.ui:133
 msgid "Move Page Right"
-msgstr ""
+msgstr "Presunúť stránku doprava"
 
 #: src/plugins/menu-search/gtk/menus.ui:134
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Move the current page right"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Presunúť aktuálnu stránku doprava"
 
 #: src/plugins/menu-search/gtk/menus.ui:139
-#, fuzzy
-#| msgid "Close Page"
+
 msgid "Move Page Up"
-msgstr "Zatvoriť stránku"
+msgstr "Presunúť stránku nahor"
 
 #: src/plugins/menu-search/gtk/menus.ui:140
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Move the current page up"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Presunúť aktuálnu stránku nahor"
 
 #: src/plugins/menu-search/gtk/menus.ui:152
 msgid "Reload Files"
@@ -5482,22 +5560,19 @@ msgid "Reload the contents of open files"
 msgstr "Znova načíta obsah otvorených súborov"
 
 #: src/plugins/menu-search/gtk/menus.ui:159
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Print the current page"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Vytlačiť aktuálnu stránku"
 
 #: src/plugins/menu-search/gtk/menus.ui:170
-#, fuzzy
-#| msgid "Close the current page"
+
 msgid "Find a string in the current page"
-msgstr "Zavrie aktuálnu stránku"
+msgstr "Nájsť reťazec na aktuálnej stránke"
 
 #: src/plugins/menu-search/gtk/menus.ui:177
-#, fuzzy
-#| msgid "Navigate to a symbol within the current page"
+
 msgid "Find and replace a string in the current page"
-msgstr "Presun na symbol na aktuálnej stránke"
+msgstr "Nájsť a nahradiť reťazec na aktuálnej stránke"
 
 #: src/plugins/menu-search/gtk/menus.ui:183
 msgid "Move to next search result"
@@ -5657,82 +5732,94 @@ msgstr "Sekcia"
 msgid "Suggested GNOME Projects"
 msgstr "Navrhované projekty GNOME"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:30
-msgid "Boxes"
-msgstr "Boxy"
-
 #: src/plugins/newcomers/gbp-newcomers-section.ui:31
-msgid "A GNOME application to access remote or virtual systems"
-msgstr "Aplikácia GNOME na prístup ku vzdialeným alebo virtuálnym systémom"
-
-#: src/plugins/newcomers/gbp-newcomers-section.ui:40
 msgid "An IDE for writing GNOME-based software"
 msgstr ""
 "Integrované vývojové prostredie pre písanie softvéru založenom na GNOME"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:49
+#: src/plugins/newcomers/gbp-newcomers-section.ui:40
 msgid "Calendar"
-msgstr "Kaledár"
+msgstr "Kalendár"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:50
+#: src/plugins/newcomers/gbp-newcomers-section.ui:41
 msgid "A calendar application for GNOME"
 msgstr "Aplikácia kalendára pre GNOME"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:58
+#: src/plugins/newcomers/gbp-newcomers-section.ui:49
 msgid "Clocks"
 msgstr "Hodiny"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:59
+#: src/plugins/newcomers/gbp-newcomers-section.ui:50
 msgid "A clock application for GNOME"
 msgstr "Aplikácia hodín pre GNOME"
 
+#: src/plugins/newcomers/gbp-newcomers-section.ui:58
+
+msgid "Contacts"
+msgstr "Kontakty"
+
+#: src/plugins/newcomers/gbp-newcomers-section.ui:59
+
+msgid "A GNOME contacts application"
+msgstr "Aplikácia kontaktov pre GNOME"
+
 #: src/plugins/newcomers/gbp-newcomers-section.ui:67
-msgid "Gitg"
-msgstr "Gitg"
+msgid "Fractal"
+msgstr "Fractal"
 
 #: src/plugins/newcomers/gbp-newcomers-section.ui:68
-msgid "Gitg is a graphical Git client"
-msgstr "Gitg je grafický klient Gitu"
+
+msgid "A Matrix client for GNOME"
+msgstr "Klient siete Matrix pre GNOME"
 
 #: src/plugins/newcomers/gbp-newcomers-section.ui:76
+msgid "Image Viewer"
+msgstr "Prehliadač obrázkov"
+
+#: src/plugins/newcomers/gbp-newcomers-section.ui:77
+msgid "A GNOME image viewer"
+msgstr "Prehliadač obrázkov pre GNOME"
+
+#: src/plugins/newcomers/gbp-newcomers-section.ui:85
 msgid "Maps"
 msgstr "Mapy"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:77
+#: src/plugins/newcomers/gbp-newcomers-section.ui:86
 msgid "A GNOME maps application"
 msgstr "Aplikácia máp pre GNOME"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:86
+#: src/plugins/newcomers/gbp-newcomers-section.ui:95
 msgid "Music"
 msgstr "Hudba"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:87
+#: src/plugins/newcomers/gbp-newcomers-section.ui:96
 msgid "Music player and management application"
 msgstr "Aplikácia na prehrávanie a správu hudby"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:95
+#: src/plugins/newcomers/gbp-newcomers-section.ui:104
 msgid "Nautilus"
 msgstr "Nautilus"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:96
+#: src/plugins/newcomers/gbp-newcomers-section.ui:105
 msgid "Default file manager for GNOME"
 msgstr "Predvolený správca súborov pre GNOME"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:104
+#: src/plugins/newcomers/gbp-newcomers-section.ui:113
 msgid "Polari"
 msgstr "Polari"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:105
+#: src/plugins/newcomers/gbp-newcomers-section.ui:114
 msgid "An IRC Client for GNOME"
 msgstr "Klient IRC pre GNOME"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:114
-msgid "Sound Recorder"
-msgstr "Záznamník zvuku"
+#: src/plugins/newcomers/gbp-newcomers-section.ui:123
+msgid "Video Player"
+msgstr "Prehrávač videa"
 
-#: src/plugins/newcomers/gbp-newcomers-section.ui:115
-msgid "A modern sound recorder for GNOME"
-msgstr "Moderná aplikácia na nahrávanie zvuku pre GNOME"
+#: src/plugins/newcomers/gbp-newcomers-section.ui:124
+
+msgid "A GNOME video player"
+msgstr "Prehrávač videa pre GNOME"
 
 #: src/plugins/notification/ide-notification-addin.c:123
 msgid "Build successful"
@@ -6958,6 +7045,24 @@ msgstr "Zlyhalo vytvorenie stromu XML."
 msgid "File must be saved locally to parse."
 msgstr "Súbor musí byť uložený miestne, aby ho bolo možné spracovať."
 
+#~ msgid "Boxes"
+#~ msgstr "Boxy"
+
+#~ msgid "A GNOME application to access remote or virtual systems"
+#~ msgstr "Aplikácia GNOME na prístup ku vzdialeným alebo virtuálnym systémom"
+
+#~ msgid "Gitg"
+#~ msgstr "Gitg"
+
+#~ msgid "Gitg is a graphical Git client"
+#~ msgstr "Gitg je grafický klient Gitu"
+
+#~ msgid "Sound Recorder"
+#~ msgstr "Záznamník zvuku"
+
+#~ msgid "A modern sound recorder for GNOME"
+#~ msgstr "Moderná aplikácia na nahrávanie zvuku pre GNOME"
+
 #~ msgid "Disk Usage"
 #~ msgstr "Využitie diskov"
 
@@ -7971,9 +8076,6 @@ msgstr "Súbor musí byť uložený miestne, aby ho bolo možné spracovať."
 #~ msgid "GIMP palette"
 #~ msgstr "Paleta programu GIMP"
 
-#~ msgid "GNOME Builder palette"
-#~ msgstr "Paleta programu Stavbár GNOME"
-
 #~ msgid "Palette name"
 #~ msgstr "Názov palety"
 
@@ -8880,9 +8982,6 @@ msgstr "Súbor musí byť uložený miestne, aby ho bolo možné spracovať."
 
 #~ msgid "If the buffer is performing background work."
 #~ msgstr "Či vyrovnávacia pamäť vykonáva prácu na pozadí."
-
-#~ msgid "Context"
-#~ msgstr "Kontext"
 
 #~ msgid "If the underlying file is read only."
 #~ msgstr "Či má byť podliehajúci súbor iba na čítanie."
