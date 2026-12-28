@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-builder/issues\n"
 "POT-Creation-Date: 2026-12-03 23:13+0000\n"
-"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"PO-Revision-Date: 2026-12-28 23:30+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
@@ -5733,7 +5733,7 @@ msgstr "Lietojiet komandas, lai palaistu būvēšanas rīkus, lietotnes vai čau
 
 #: src/plugins/shortcutui/gbp-shortcutui-dialog.ui:52
 msgid "No keyboard shortcut found"
-msgstr "Nav atrastu tastatūras saīsņu"
+msgstr "Nav atrastu tastatūras saīšņu"
 
 #: src/plugins/shortcutui/gbp-shortcutui-dialog.ui:53
 msgid "Try a different search"
@@ -5769,7 +5769,7 @@ msgstr "Tastatūras motīvs"
 
 #: src/plugins/shortcutui/tweaks.ui:16
 msgid "Shortcut themes provide a keyboard experience similar to other IDEs and editors"
-msgstr "Saīsņu motīvi nodrošina tastatūras pieredzi, kas līdzīga citām IDE un redaktoriem"
+msgstr "Saīšņu motīvi nodrošina tastatūras pieredzi, kas līdzīga citām IDE un redaktoriem"
 
 #: src/plugins/swift/gbp-swift-run-command-provider.c:77
 msgid "swift run"
